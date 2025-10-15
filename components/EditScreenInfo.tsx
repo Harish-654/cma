@@ -3,11 +3,11 @@ import { Text, View } from 'react-native';
 export const EditScreenInfo = ({ path }: { path: string }) => {
   const title = 'Open up the code for this screen:';
   const description =
-    'Change any of the text, save the file, and your app will automatically update.';
+    'Change any of the text inpi, save the file, and your app will automatically update.';
 
   return (
     <View>
-      <View className={styles.getStartedContainer}>
+      <View className='rounded-md px-1 bg-gray-300'>
         <Text className={styles.getStartedText}>{title}</Text>
         <View className={styles.codeHighlightContainer + styles.homeScreenFilename}>
           <Text>{path}</Text>
